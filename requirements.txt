@@ -1,0 +1,13 @@
+# The notebook was run in Google Colab (Python 3). Colab already provides most packages;
+# the notebook itself installs cdsapi and regionmask.
+cdsapi
+regionmask
+xarray
+netCDF4
+numpy
+scipy
+pandas
+geopandas
+shapely
+matplotlib
+requests
